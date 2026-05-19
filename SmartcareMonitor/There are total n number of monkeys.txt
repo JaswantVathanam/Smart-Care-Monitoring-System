@@ -1,0 +1,1 @@
+There are total n number of monkeys sitting on the branches of the huge tree. As travellers offer bananas and peanuts, the monkeys jump down the tree. If every monkey can eat k bananas, and j peanuts. If total m number of bananas and p number of peanuts are offered 

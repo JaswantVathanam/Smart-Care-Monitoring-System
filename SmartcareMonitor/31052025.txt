@@ -1,0 +1,24 @@
+31/05/2025:
+Java'
+1. Find the count of the prime digits of the given number.
+2. Print the prime digit for the given number
+3. To check the given number is prime no or not.
+4. Print the prime nos In the given range
+ip
+5 - 10
+
+(nested for)
+
+5. Java pgm. to reverse the given number without using right side formation
+
+6. prime factors of the given number
+7. to check the given number is palindrome number or not
+
+06/06/2025
+1. Java pgm to print the max consecutive 1s in the given arr
+ip: 8
+1 1 0 1 1 1 0 1
+
+op: 3
+
+2. reverse the array

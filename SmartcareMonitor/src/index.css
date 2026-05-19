@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define custom component classes */
+@layer components {
+  /* Custom border class that sets the border color using our CSS variable */
+  .border-border {
+    border-color: hsl(var(--border));
+  }
+}
+
+@layer base {
+  /* Apply our custom border color to all elements */
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom CSS Variables and base styles */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Microsoft-inspired primary color - purple */
+    --primary: 262 83% 58%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 262 83% 95%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;    /* custom border color */
+    --input: 214.3 31.8% 91.4%;
+    --ring: 262 83% 58%;
+
+    --radius: 0.5rem;
+
+    /* Status colors */
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --danger: 0 84% 60%;
+    --info: 221 83% 53%;
+    
+    /* Sidebar theme */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 262 83% 58%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 262 83% 58%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 262 83% 58%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 262 83% 58%;
+
+    /* Status colors */
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --danger: 0 84% 60%;
+    --info: 221 83% 53%;
+    
+    /* Sidebar theme */
+    --sidebar-background: 222.2 84% 4.9%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 262 83% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217.2 32.6% 17.5%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217.2 32.6% 17.5%;
+    --sidebar-ring: 262 83% 58%;
+  }
+}
+
+/* Additional animations and custom styles */
+
+@keyframes pulse-animation {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+}
+
+.animate-pulse-custom {
+  animation: pulse-animation 1.5s infinite;
+}
+
+/* Updated gradient-card with enhanced shadows, padding, and hover effects */
+.gradient-card {
+  @apply bg-gradient-to-br from-white via-accent-foreground to-accent/30 dark:from-card dark:via-muted-foreground dark:to-accent/10;
+  @apply rounded-lg shadow-2xl p-4 transition-transform hover:scale-105;
+}
+
+/* Animation for slide-up effect */
+@keyframes slide-up {
+  0% {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease forwards;
+}
+
+/* Staggered animation delays for children elements */
+.staggered-children > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.staggered-children > *:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.staggered-children > *:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.staggered-children > *:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.staggered-children > *:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.staggered-children > *:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+/* Custom header and footer styles */
+.header {
+  @apply bg-gradient-to-r from-brand-primary to-brand-secondary py-6 px-8 text-white shadow-lg;
+}
+
+.footer {
+  @apply bg-gray-900 py-4 text-center text-white;
+}
+
+/* Typography improvements */
+h1, h2, h3 {
+  @apply tracking-tight;
+}
+
+p {
+  @apply leading-relaxed;
+}
+
+/* Button transitions for interactive elements */
+.button {
+  @apply transition-colors duration-200 ease-in-out;
+}
+
+.button:hover {
+  @apply bg-brand-secondary;
+}
+
+/* Optional: Dashboard container background pattern */
+.dashboard-background {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.6),
+      rgba(255, 255, 255, 0.6)
+    ),
+    url('/pattern.png');
+  background-size: cover;
+}

@@ -1,0 +1,17 @@
+07/06/2025:
+
+Reverse the given array
+Missing number
+Single number
+Consecutive of ones
+Move all zeros to the left and ones to the right
+Armstrong number
+Adam number
+Perfect Number
+Palindrome number
+
+
+//String
+TO PRINT THE NO OF WORDS IN THE GIVEN STRING
+PGM TO CHANGE THE UPPER CASE TO LOWER CASE WITHOUT USING IN-BUILT FN.
+TO PRINT THE VOWELS COUNT IN THE GIVEN STRING
